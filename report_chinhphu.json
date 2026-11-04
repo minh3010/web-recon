@@ -1,0 +1,1076 @@
+{
+  "url": "https://chinhphu.vn",
+  "title": "Cổng Thông tin điện tử Chính phủ",
+  "total_blocks": 3,
+  "blocks": [
+    {
+      "block_id": "block_001",
+      "dom_tag": "div",
+      "dom_class": "TopBar",
+      "dom_id": "TopBar",
+      "bbox": {
+        "height": 299,
+        "width": 1170,
+        "x": 0,
+        "y": 0
+      },
+      "elements": [
+        {
+          "order": 1,
+          "type": "table",
+          "text": "English\n中文"
+        },
+        {
+          "order": 2,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/banner/svg.png",
+          "alt": "Cổng thông tin điện tử Chính phủ"
+        },
+        {
+          "order": 3,
+          "type": "li",
+          "text": "TRANG CHỦ"
+        },
+        {
+          "order": 4,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/Logo/quoc-huy.png",
+          "alt": ""
+        },
+        {
+          "order": 5,
+          "type": "li",
+          "text": "CHÍNH PHỦ"
+        },
+        {
+          "order": 6,
+          "type": "li",
+          "text": "CÔNG DÂN"
+        },
+        {
+          "order": 7,
+          "type": "li",
+          "text": "DOANH NGHIỆP"
+        },
+        {
+          "order": 8,
+          "type": "li",
+          "text": "KIỀU BÀO"
+        },
+        {
+          "order": 9,
+          "type": "li",
+          "text": "BÁO ĐIỆN TỬ CHÍNH PHỦ"
+        },
+        {
+          "order": 10,
+          "type": "li",
+          "text": "VĂN PHÒNG CHÍNH PHỦ"
+        },
+        {
+          "order": 11,
+          "type": "img",
+          "src": "https://kttv.gov.vn/Upload/WeatherSymbol/2008/8/22/270.gif",
+          "alt": "icon"
+        },
+        {
+          "order": 12,
+          "type": "table",
+          "text": "Chiến dịch 500 ngày đêm tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ\n\nQuyết tâm thực hiện thắng lợi Nghị quyết Đại hội XIV của Đảng: Đưa đất nước tiến vào kỷ nguyên mới\n\nBảo vệ nền tảng tư tưởng của Đảng trong kỷ nguyên phát triển mới\n\nPhát triển kinh tế nhà nước trong kỷ nguyên mới\n\nNghị quyết 80-NQ/TW: Thúc đẩy phát triển văn hóa Việt Nam trong kỷ nguyên mới"
+        },
+        {
+          "order": 13,
+          "type": "p",
+          "text": "Chiến dịch 500 ngày đêm tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ"
+        },
+        {
+          "order": 14,
+          "type": "p",
+          "text": "Quyết tâm thực hiện thắng lợi Nghị quyết Đại hội XIV của Đảng: Đưa đất nước tiến vào kỷ nguyên mới"
+        },
+        {
+          "order": 15,
+          "type": "p",
+          "text": "Bảo vệ nền tảng tư tưởng của Đảng trong kỷ nguyên phát triển mới"
+        },
+        {
+          "order": 16,
+          "type": "p",
+          "text": "Phát triển kinh tế nhà nước trong kỷ nguyên mới"
+        },
+        {
+          "order": 17,
+          "type": "p",
+          "text": "Nghị quyết 80-NQ/TW: Thúc đẩy phát triển văn hóa Việt Nam trong kỷ nguyên mới"
+        }
+      ]
+    },
+    {
+      "block_id": "block_002",
+      "dom_tag": "div",
+      "dom_class": "ContentBanner",
+      "dom_id": "",
+      "bbox": {
+        "height": 6579,
+        "width": 770,
+        "x": 0,
+        "y": 299
+      },
+      "elements": [
+        {
+          "order": 1,
+          "type": "table",
+          "text": "Tiếp tục tăng cường củng cố, xây dựng tổ chức cơ sở đảng và nâng cao chất lượng đội ngũ đảng viên\n(Chinhphu.vn) - Thay mặt Bộ Chính trị, Ủy viên Bộ Chính trị, Thường trực Ban Bí thư Trần Cẩm Tú đã ký ban hành Kết luận số 58-KL/TW ngày 26/6/2026 về tiếp tục...\nThủ tướng Lê Minh Hưng: Khẩn trương hoàn thiện Khung Kiến trúc tổng thể quốc gia số\nThủ tướng: Các bộ trưởng trực tiếp chỉ đạo, chịu trách nhiệm đến cùng về tiến độ, chất lượng dữ liệu\nRà soát văn bản quy phạm pháp luật: Làm rõ bất cập, nguyên nhân, thẩm quyền, phương án và thời hạn xử lý\nPhó Thủ tướng Thường trực Phạm Gia Túc tiếp lãnh đạo 2 doanh nghiệp năng lượng lớn của Nhật Bản\nKiến tạo hành lang pháp lý ổn định, đột phá, khả thi để phát triển đô thị đặc biệt và đặc khu kinh tế\nCầu truyền hình \"Rạng rỡ tên Người\": Khắc họa hành trình 50 năm TPHCM phát triển và vươn mình\nPhó Thủ tướng Thường trực Phạm Gia Túc chỉ đạo bảo đảm tiến độ các dự án phục vụ Hội nghị cấp cao APEC 2027\nNgành Nông nghiệp và Môi trường phải tiên phong hoàn thiện thể chế, chuyển đổi số để tạo động lực tăng trưởng\nThủ tướng Lê Minh Hưng: Quân đội vừa củng cố sức mạnh truyền thống, vừa hình thành năng lực mới hiện đại\nThủ tướng tiếp Chủ tịch Ngân hàng JBIC Nhật Bản: Hỗ trợ Việt Nam triển khai các dự án, định hướng chiến lược\nThủ tướng: Kiến tạo môi trường an ninh, an toàn cho phát triển để đất nước bứt phá đi lên\nTổng Bí thư, Chủ tịch nước: Xây dựng Thành phố Hồ Chí Minh thành một siêu đô thị chiến lược\nTự hào 50 năm Thành phố mang tên Bác: Hướng tới xây dựng TPHCM thành một siêu đô thị toàn cầu\nPhó Thủ tướng Hồ Quốc Dũng dự khởi công dự án Khu công nghệ số tập trung Yên Bình, Thái Nguyên\nKhẩn trương hoàn thiện, không để chậm tiến độ 23 dự án luật, nghị quyết\nPhát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Lễ kỷ niệm 50 năm thành phố Sài Gòn - Gia Định vinh dự mang tên Chủ tịch Hồ Chí Minh\nThành phố không chỉ mang tên Bác, mà phải thực hiện cho được mong muốn của Bác\nTổng Bí thư, Chủ tịch nước Tô Lâm và lãnh đạo Đảng, Nhà nước dâng hoa tưởng nhớ Chủ tịch Hồ Chí Minh\nSáng 2/7, kỷ niệm trọng thể 50 năm Ngày Thành phố Sài Gòn-Gia Định mang tên Chủ tịch Hồ Chí Minh\nThành phố Hồ Chí Minh: Từ tên gọi lịch sử đến sứ mệnh mới\nViệc triển khai thực hiện Nghị quyết 57: Phải thực chất và hiệu quả hơn\nChủ tịch Quốc hội: Xây dựng lực lượng an ninh đối ngoại chủ động, tinh nhuệ, hiện đại\nPhim tài liệu 'Một năm sắp xếp lại giang sơn - Tinh gọn, gần dân, hiệu quả'\nHội nghị toàn quốc sơ kết 1 năm 6 tháng triển khai thực hiện Nghị quyết số 57\nToàn văn phát biểu chỉ đạo của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Hội nghị sơ kết 1 năm vận hành mô hình tổ chức tổng thể của hệ thống chính trị và mô hình chính quyền 3 cấp\nPhân công công tác của Bộ trưởng, Chủ nhiệm Đặng Xuân Phong và các Phó Chủ nhiệm Văn phòng Chính phủ\nChuyển trọng tâm sang nâng cao chất lượng vận hành của bộ máy mới\nMột năm vận hành mô hình mới: Tạo bước chuyển về chất trong quản trị quốc gia theo hướng hiện đại\n\t\t\nBẢN ĐỒ HÀNH CHÍNH\nTRANG TIN ĐIỆN TỬ CỦA CÁC PHÓ THỦ TƯỚNG CHÍNH PHỦ\n\nPhó Thủ tướng\n\nPHẠM GIA TÚC\n\nPhó Thủ tướng\n\nPHAN VĂN GIANG\n\nPhó Thủ tướng\n\nPHẠM THỊ THANH TRÀ\n\nPhó Thủ tướng\n\nHỒ QUỐC DŨNG\n\nPhó Thủ tướng\n\nNGUYỄN VĂN THẮNG\n\nPhó Thủ tướng\n\nLÊ TIẾN CHÂU\nCHỈ ĐẠO ĐIỀU HÀNH\nTriển khai Nghị quyết bổ sung dự toán thu NSNN năm 2024 và phê chuẩn quyết toán NSNN năm 2024\n\n(Chinhphu.vn) - Thủ tướng Chính phủ ban hành Chỉ thị số 28/CT-TTg ngày 3/7/2026 về việc thực hiện Nghị quyết số 21/2026/QH16 ngày 24/4/2026 của Quốc...\n\n19:03\nCơ chế, chính sách bảo tồn, phát huy văn hóa truyền thống các dân tộc thiểu số\n18:55\nMức phạt vi phạm hành chính trong lĩnh vực tiết kiệm, chống lãng phí\n18:35\nQuy định mới bảo đảm chuyến bay chuyên cơ, chuyên khoang\n\t\t\nTHÔNG CÁO BÁO CHÍ\nChỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 3/7/2026\n\n(Chinhphu.vn) - Văn phòng Chính phủ vừa có Thông cáo báo chí chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 3/7/2026.\n\n10:04\nChỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 02/7/2026\n19:05\nChỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 01/7/2026\n17:02\nKết luận của Thủ tướng Chính phủ Lê Minh Hưng tại Hội nghị sơ kết 6 tháng đầu năm 2026 Ban chỉ đạo..."
+        },
+        {
+          "order": 2,
+          "type": "table",
+          "text": "Tiếp tục tăng cường củng cố, xây dựng tổ chức cơ sở đảng và nâng cao chất lượng đội ngũ đảng viên\n(Chinhphu.vn) - Thay mặt Bộ Chính trị, Ủy viên Bộ Chính trị, Thường trực Ban Bí thư Trần Cẩm Tú đã ký ban hành Kết luận số 58-KL/TW ngày 26/6/2026 về tiếp tục...\nThủ tướng Lê Minh Hưng: Khẩn trương hoàn thiện Khung Kiến trúc tổng thể quốc gia số\nThủ tướng: Các bộ trưởng trực tiếp chỉ đạo, chịu trách nhiệm đến cùng về tiến độ, chất lượng dữ liệu\nRà soát văn bản quy phạm pháp luật: Làm rõ bất cập, nguyên nhân, thẩm quyền, phương án và thời hạn xử lý\nPhó Thủ tướng Thường trực Phạm Gia Túc tiếp lãnh đạo 2 doanh nghiệp năng lượng lớn của Nhật Bản\nKiến tạo hành lang pháp lý ổn định, đột phá, khả thi để phát triển đô thị đặc biệt và đặc khu kinh tế\nCầu truyền hình \"Rạng rỡ tên Người\": Khắc họa hành trình 50 năm TPHCM phát triển và vươn mình\nPhó Thủ tướng Thường trực Phạm Gia Túc chỉ đạo bảo đảm tiến độ các dự án phục vụ Hội nghị cấp cao APEC 2027\nNgành Nông nghiệp và Môi trường phải tiên phong hoàn thiện thể chế, chuyển đổi số để tạo động lực tăng trưởng\nThủ tướng Lê Minh Hưng: Quân đội vừa củng cố sức mạnh truyền thống, vừa hình thành năng lực mới hiện đại\nThủ tướng tiếp Chủ tịch Ngân hàng JBIC Nhật Bản: Hỗ trợ Việt Nam triển khai các dự án, định hướng chiến lược\nThủ tướng: Kiến tạo môi trường an ninh, an toàn cho phát triển để đất nước bứt phá đi lên\nTổng Bí thư, Chủ tịch nước: Xây dựng Thành phố Hồ Chí Minh thành một siêu đô thị chiến lược\nTự hào 50 năm Thành phố mang tên Bác: Hướng tới xây dựng TPHCM thành một siêu đô thị toàn cầu\nPhó Thủ tướng Hồ Quốc Dũng dự khởi công dự án Khu công nghệ số tập trung Yên Bình, Thái Nguyên\nKhẩn trương hoàn thiện, không để chậm tiến độ 23 dự án luật, nghị quyết\nPhát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Lễ kỷ niệm 50 năm thành phố Sài Gòn - Gia Định vinh dự mang tên Chủ tịch Hồ Chí Minh\nThành phố không chỉ mang tên Bác, mà phải thực hiện cho được mong muốn của Bác\nTổng Bí thư, Chủ tịch nước Tô Lâm và lãnh đạo Đảng, Nhà nước dâng hoa tưởng nhớ Chủ tịch Hồ Chí Minh\nSáng 2/7, kỷ niệm trọng thể 50 năm Ngày Thành phố Sài Gòn-Gia Định mang tên Chủ tịch Hồ Chí Minh\nThành phố Hồ Chí Minh: Từ tên gọi lịch sử đến sứ mệnh mới\nViệc triển khai thực hiện Nghị quyết 57: Phải thực chất và hiệu quả hơn\nChủ tịch Quốc hội: Xây dựng lực lượng an ninh đối ngoại chủ động, tinh nhuệ, hiện đại\nPhim tài liệu 'Một năm sắp xếp lại giang sơn - Tinh gọn, gần dân, hiệu quả'\nHội nghị toàn quốc sơ kết 1 năm 6 tháng triển khai thực hiện Nghị quyết số 57\nToàn văn phát biểu chỉ đạo của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Hội nghị sơ kết 1 năm vận hành mô hình tổ chức tổng thể của hệ thống chính trị và mô hình chính quyền 3 cấp\nPhân công công tác của Bộ trưởng, Chủ nhiệm Đặng Xuân Phong và các Phó Chủ nhiệm Văn phòng Chính phủ\nChuyển trọng tâm sang nâng cao chất lượng vận hành của bộ máy mới\nMột năm vận hành mô hình mới: Tạo bước chuyển về chất trong quản trị quốc gia theo hướng hiện đại\n\t\t\nBẢN ĐỒ HÀNH CHÍNH"
+        },
+        {
+          "order": 3,
+          "type": "h1",
+          "text": "Tiếp tục tăng cường củng cố, xây dựng tổ chức cơ sở đảng và nâng cao chất lượng đội ngũ đảng viên"
+        },
+        {
+          "order": 4,
+          "type": "img",
+          "src": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/7/3/avatar1783082418958-17830824195131829848879.jpg",
+          "alt": "Tiếp tục tăng cường củng cố, xây dựng tổ chức cơ sở đảng và nâng cao chất lượng đội ngũ đảng viên"
+        },
+        {
+          "order": 5,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/gopyhienke/banner-cong.jpg",
+          "alt": "image"
+        },
+        {
+          "order": 6,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/banner/gis2025v6.jpg",
+          "alt": "Bản đồ nước CHXHCN Việt Nam"
+        },
+        {
+          "order": 7,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/banner/tbtctn_tolam.png",
+          "alt": ""
+        },
+        {
+          "order": 8,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/banner/ttgleminhhung2026.png",
+          "alt": "Trang tin Thủ tướng Chính phủ"
+        },
+        {
+          "order": 9,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/banner/camnangpcv2.jpg",
+          "alt": ""
+        },
+        {
+          "order": 10,
+          "type": "table",
+          "text": "TRANG TIN ĐIỆN TỬ CỦA CÁC PHÓ THỦ TƯỚNG CHÍNH PHỦ\n\nPhó Thủ tướng\n\nPHẠM GIA TÚC\n\nPhó Thủ tướng\n\nPHAN VĂN GIANG\n\nPhó Thủ tướng\n\nPHẠM THỊ THANH TRÀ\n\nPhó Thủ tướng\n\nHỒ QUỐC DŨNG\n\nPhó Thủ tướng\n\nNGUYỄN VĂN THẮNG\n\nPhó Thủ tướng\n\nLÊ TIẾN CHÂU"
+        },
+        {
+          "order": 11,
+          "type": "h2",
+          "text": "TRANG TIN ĐIỆN TỬ CỦA CÁC PHÓ THỦ TƯỚNG CHÍNH PHỦ"
+        },
+        {
+          "order": 12,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/files/img_ttg/ptt-pham-gia-tuc-1.jpg",
+          "alt": "Phó Thủ tướng Phạm Gia Túc"
+        },
+        {
+          "order": 13,
+          "type": "p",
+          "text": "Phó Thủ tướng"
+        },
+        {
+          "order": 14,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/files/img_ttg/ptt-phan-van-giang-1.jpg",
+          "alt": "Phó Thủ tướng Phan Văn Giang"
+        },
+        {
+          "order": 15,
+          "type": "p",
+          "text": "Phó Thủ tướng"
+        },
+        {
+          "order": 16,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/files/img_ttg/ptt-pham-thi-thanh-tra9.png",
+          "alt": "Phó Thủ tướng Phạm Thị Thanh Trà"
+        },
+        {
+          "order": 17,
+          "type": "p",
+          "text": "Phó Thủ tướng"
+        },
+        {
+          "order": 18,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/files/img_ttg/ptt-ho-quoc-dung9.png",
+          "alt": "Phó Thủ tướng Hồ Quốc Dũng"
+        },
+        {
+          "order": 19,
+          "type": "p",
+          "text": "Phó Thủ tướng"
+        },
+        {
+          "order": 20,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/files/img_ttg/ptt-nguyen-van-thang.png",
+          "alt": "Phó Thủ tướng Nguyễn Văn Thắng"
+        },
+        {
+          "order": 21,
+          "type": "p",
+          "text": "Phó Thủ tướng"
+        },
+        {
+          "order": 22,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/files/img_ttg/ptt-le-tien-chau.jpg",
+          "alt": "Phó Thủ tướng Lê Tiến Châu"
+        },
+        {
+          "order": 23,
+          "type": "p",
+          "text": "Phó Thủ tướng"
+        },
+        {
+          "order": 24,
+          "type": "table",
+          "text": "CHỈ ĐẠO ĐIỀU HÀNH\nTriển khai Nghị quyết bổ sung dự toán thu NSNN năm 2024 và phê chuẩn quyết toán NSNN năm 2024\n\n(Chinhphu.vn) - Thủ tướng Chính phủ ban hành Chỉ thị số 28/CT-TTg ngày 3/7/2026 về việc thực hiện Nghị quyết số 21/2026/QH16 ngày 24/4/2026 của Quốc...\n\n19:03\nCơ chế, chính sách bảo tồn, phát huy văn hóa truyền thống các dân tộc thiểu số\n18:55\nMức phạt vi phạm hành chính trong lĩnh vực tiết kiệm, chống lãng phí\n18:35\nQuy định mới bảo đảm chuyến bay chuyên cơ, chuyên khoang\n\t\t\nTHÔNG CÁO BÁO CHÍ\nChỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 3/7/2026\n\n(Chinhphu.vn) - Văn phòng Chính phủ vừa có Thông cáo báo chí chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 3/7/2026.\n\n10:04\nChỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 02/7/2026\n19:05\nChỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 01/7/2026\n17:02\nKết luận của Thủ tướng Chính phủ Lê Minh Hưng tại Hội nghị sơ kết 6 tháng đầu năm 2026 Ban chỉ đạo..."
+        },
+        {
+          "order": 25,
+          "type": "li",
+          "text": "CHỈ ĐẠO ĐIỀU HÀNH"
+        },
+        {
+          "order": 26,
+          "type": "img",
+          "src": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/7/3/082446063-1735190556-1783078168374460167065-0-28-374-626-crop-1783078192509855955315.jpg",
+          "alt": "Triển khai Nghị quyết bổ sung dự toán thu NSNN năm 2024 và phê chuẩn quyết toán NSNN năm 2024"
+        },
+        {
+          "order": 27,
+          "type": "p",
+          "text": "(Chinhphu.vn) - Thủ tướng Chính phủ ban hành Chỉ thị số 28/CT-TTg ngày 3/7/2026 về việc thực hiện Nghị quyết số 21/2026/QH16 ngày 24/4/2026 của Quốc..."
+        },
+        {
+          "order": 28,
+          "type": "li",
+          "text": "19:03\nCơ chế, chính sách bảo tồn, phát huy văn hóa truyền thống các dân tộc thiểu số"
+        },
+        {
+          "order": 29,
+          "type": "li",
+          "text": "18:55\nMức phạt vi phạm hành chính trong lĩnh vực tiết kiệm, chống lãng phí"
+        },
+        {
+          "order": 30,
+          "type": "li",
+          "text": "18:35\nQuy định mới bảo đảm chuyến bay chuyên cơ, chuyên khoang"
+        },
+        {
+          "order": 31,
+          "type": "li",
+          "text": "THÔNG CÁO BÁO CHÍ"
+        },
+        {
+          "order": 32,
+          "type": "img",
+          "src": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/7/3/nghethuatbieudien-17830658044711496332401-17830823879942005616159-20-0-506-777-crop-1783082618420973416576.jpg",
+          "alt": "Chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 3/7/2026"
+        },
+        {
+          "order": 33,
+          "type": "p",
+          "text": "(Chinhphu.vn) - Văn phòng Chính phủ vừa có Thông cáo báo chí chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 3/7/2026."
+        },
+        {
+          "order": 34,
+          "type": "li",
+          "text": "10:04\nChỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 02/7/2026"
+        },
+        {
+          "order": 35,
+          "type": "li",
+          "text": "19:05\nChỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 01/7/2026"
+        },
+        {
+          "order": 36,
+          "type": "li",
+          "text": "17:02\nKết luận của Thủ tướng Chính phủ Lê Minh Hưng tại Hội nghị sơ kết 6 tháng đầu năm 2026 Ban chỉ đạo..."
+        },
+        {
+          "order": 37,
+          "type": "table",
+          "text": "HỆ THỐNG VĂN BẢN\nSố ký hiệu\nNgày ban hành\tTrích yếu\n66/QĐ-BCĐ\n02/07/2026\t\nBan hành Quy chế tổ chức và hoạt động của Ban Chỉ đạo quốc gia chống buôn lậu, gian lận thương mại và hàng giả\n1183/QĐ-TTg\n01/07/2026\t\nVề giải thể Ban Chỉ đạo tái cơ cấu Tổng công ty Công nghiệp tàu thủy (SBIC)\n269/2026/NĐ-CP\n01/07/2026\t\nQuy định một số cơ chế, chính sách bảo tồn và phát huy văn hóa truyền thống các dân tộc thiểu số\n268/2026/NĐ-CP\n01/07/2026\t\nVề khuyến nông\n265/2026/NĐ-CP\n01/07/2026\t\nQuy định xử phạt vi phạm hành chính trong lĩnh vực tiết kiệm, chống lãng phí\n264/2026/NĐ-CP\n01/07/2026\t\nVề bảo đảm chuyến bay chuyên cơ, chuyên khoang\n172/NQ-CP\n01/07/2026\t\nVề việc dự án Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng\n28/2026/TT-BYT\n01/07/2026\t\nBan hành Danh mục thuốc hóa dược, thuốc dược liệu, vắc xin, sinh phẩm, nguyên liệu làm thuốc, bán thành phẩm thuốc và bán thành phẩm dược liệu có mức độ rủi ro cao, mức độ rủi ro trung bình thuộc trách nhiệm quản lý của Bộ Y tế\n27/2026/TT-BYT\n01/07/2026\t\nBan hành Danh mục thực phẩm; dụng cụ chứa đựng thực phẩm, vật liệu bao gói tiếp xúc trực tiếp với thực phẩm có mức độ rủi ro trung bình thuộc trách nhiệm quản lý của Bộ Y tế\n26/2026/TT-BYT\n01/07/2026\t\nBan hành Danh mục dược liệu, thuốc cổ truyền có mức độ rủi ro trung bình thuộc trách nhiệm quản lý của Bộ Y tế\nXem thêm\n\t\t\nCỔNG\nDỊCH VỤ CÔNG\nQUỐC GIA\nDịch vụ công trực tuyến\nThủ tục hành chính\nPhản ánh kiến nghị\n\t\t\nXÂY DỰNG CHÍNH SÁCH \nCHÍNH SÁCH MỚI\nỨng dụng công nghệ phải lấy người học làm trung tâm\n\n(Chinhphu.vn) - Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Thông tư số 49/2026/TT-BGDĐT quy định ứng...\n\n15:40\nDanh mục sản phẩm, hàng hóa có mức độ rủi ro cao lĩnh vực khoa học và công nghệ\n17:32\nQuy định mức thu phí thi hành án dân sự\n\t\n \n\t\nTHAM VẤN CHÍNH SÁCH\nNhiều bộ ngành, địa phương giải ngân vốn đầu tư công đạt thấp\n\n(Chinhphu.vn) - Bộ Tài chính cho biết, số giải ngân vốn đầu tư công từ đầu năm đến hết ngày...\n\n16:55\nDự kiến học sinh, sinh viên khó khăn được vay đến 8 triệu đồng/tháng\n17:22\nĐề xuất quy định mới về thuế tài nguyên\n \nGÓP Ý DỰ THẢO\nTải xuống\nDự thảo Thông tư hướng dẫn một số nội dung xác định và quản lý chi phí dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng\nXem toàn văn\nXem các góp ý\n Gửi góp ý\nTải xuống\nDự thảo Thông tư ban hành định mức xây dựng áp dụng cho Dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng\nXem toàn văn\nXem các góp ý\n Gửi góp ý\nTải xuống\nDự thảo Quyết định của Thủ tướng Chính phủ về tín dụng đối với học sinh, sinh viên\nXem toàn văn\nXem các góp ý\n Gửi góp ý\nTải xuống\nDự thảo Thông tư sửa đổi, bổ sung một số điều của Thông tư số 152/2015/TT-BTC ngày 02 tháng 10 năm 2015 của Bộ trưởng Bộ Tài chính hướng dẫn về thuế tài nguyên\nXem toàn văn\nXem các góp ý\n Gửi góp ý\nXem thêm\nBỘ, CƠ QUAN CHÍNH PHỦ\nChính sách về khuyến nông\n\n(Chinhphu.vn) - Nhiều chính sách về khuyến nông được quy định tại Nghị định số 268/2026/NĐ-CP của...\n\n14:41\nGiải thể Ban chỉ đạo tái cơ cấu Tổng công ty Công nghiệp tàu thủy\n14:31\nQuy định mới về phù hiệu, cấp hiệu, trang phục và biển hiệu của công chức thuế\n11:40\nKhẩn trương hoàn thiện, không để chậm tiến độ 23 dự án luật, nghị quyết\n\t\t\nTỈNH, THÀNH PHỐ\nPhê chuẩn miễn nhiệm chức vụ Phó Chủ tịch UBND Thành phố Hồ Chí Minh\n\n(Chinhphu.vn) - Thủ tướng Chính phủ Lê Minh Hưng vừa ký Quyết định số 1198/QĐ-TTg ngày 3/7/2026 phê...\n\n17:53\nCác biện pháp bảo đảm tái hòa nhập cộng đồng đối với người chấp hành xong hình phạt tù\n16:14\nChấm dứt hoạt động dự án Đầu tư Khai thác và tuyển quặng sắt mỏ Thạch Khê – Hà Tĩnh\n16:01\nQuy định về thi hành án đối với pháp nhân thương mại\nCÁC BỘ VÀ CƠ QUAN NGANG BỘ\nBộ Quốc phòng\nBộ Công an\nBộ Ngoại giao\nBộ Nội vụ\nBộ Tư pháp\nBộ Tài chính\nBộ Công Thương\nBộ Nông nghiệp và Môi trường\nBộ Xây dựng\nBộ Văn hóa, Thể thao và Du lịch\nBộ Khoa học và Công nghệ\nBộ Giáo dục và Đào tạo\nBộ Y tế\nBộ Dân tộc và Tôn giáo\nVăn phòng Chính phủ\nNgân hàng Nhà nước Việt Nam\nThanh tra Chính phủ\n\t\t\nTHÔNG TIN CÁC TỈNH, THÀNH PHỐ\nThành phố Hà Nội\nThành phố Hồ Chí Minh\nThành phố Hải Phòng\nThành phố Đà Nẵng\nThành phố Cần Thơ\nThành phố Huế\nThành phố Đồng Nai\nTỉnh An Giang\nTỉnh Bắc Ninh\nTỉnh Cao Bằng\nTỉnh Cà Mau\nTỉnh Điện Biên\nTỉnh Đắk Lắk\nTỉnh Đồng Tháp\nTỉnh Gia Lai\nTỉnh Hà Tĩnh\nTỉnh Hưng Yên\nTỉnh Khánh Hòa\nTỉnh Lai Châu\nTỉnh Lào Cai\nTỉnh Lâm Đồng\nTỉnh Lạng Sơn\nTỉnh Nghệ An\nTỉnh Ninh Bình\nTỉnh Phú Thọ\nTỉnh Quảng Ngãi\nTỉnh Quảng Ninh\nTỉnh Quảng Trị\nTỉnh Sơn La\nTỉnh Thanh Hóa\nTỉnh Thái Nguyên\nTỉnh Tuyên Quang\nTỉnh Tây Ninh\nTỉnh Vĩnh Long\nCHÍNH PHỦ VỚI CÔNG DÂN\nĐang xây nhà, có được xác nhận ‘chưa có nhà ở’ để vay ưu đãi?\n\n(Chinhphu.vn) - Ông Hoàng Kim Chung (Hà Nội) là viên chức, có nhu cầu vay vốn ưu đãi qua Ngân hàng...\n\n11:05\nChuyển xếp ngạch chuyên viên chính các chức danh thuộc HĐND xã\n10:04\nKhai thuế đất theo quyết định chuyển mục đích hay ngày cấp Giấy chứng nhận?\n09:03\nXác định thời điểm sử dụng đất khi cấp Giấy chứng nhận\nGửi phản ánh, kiến nghị \n\t\t\nCHÍNH PHỦ VỚI DOANH NGHIỆP\nKhung chuẩn mực đạo đức, văn hóa kinh doanh gắn với bản sắc dân tộc và tiếp cận được tinh hoa văn...\n\n(Chinhphu.vn) - Phó Thủ tướng Phạm Thị Thanh Trà vừa ký Quyết định số 1157/QĐ-TTg ngày 26/6/2026...\n\n17:13\nHình thành các doanh nghiệp công nghệ chiến lược quy mô lớn giai đoạn 2026-2030\n17:56\nXây dựng nền kinh tế số năng động dựa trên nền tảng số, dữ liệu và AI\n16:49\nChủ trương quyết toán chi phí tiền lương của 3 Ngân hàng: CB, GPBank và OceanBank\nGửi phản ánh, kiến nghị \nCÁC TRANG THÀNH PHẦN\nTrang thông tin doanh nghiệp\nGiải đáp chính sách Online\nChuyên trang Thủ đô Hà Nội\nChuyên trang Thành phố Hồ Chí Minh\nDiễn đàn Cạnh tranh quốc gia\nTiếng chuông"
+        },
+        {
+          "order": 38,
+          "type": "table",
+          "text": "HỆ THỐNG VĂN BẢN\nSố ký hiệu\nNgày ban hành\tTrích yếu\n66/QĐ-BCĐ\n02/07/2026\t\nBan hành Quy chế tổ chức và hoạt động của Ban Chỉ đạo quốc gia chống buôn lậu, gian lận thương mại và hàng giả\n1183/QĐ-TTg\n01/07/2026\t\nVề giải thể Ban Chỉ đạo tái cơ cấu Tổng công ty Công nghiệp tàu thủy (SBIC)\n269/2026/NĐ-CP\n01/07/2026\t\nQuy định một số cơ chế, chính sách bảo tồn và phát huy văn hóa truyền thống các dân tộc thiểu số\n268/2026/NĐ-CP\n01/07/2026\t\nVề khuyến nông\n265/2026/NĐ-CP\n01/07/2026\t\nQuy định xử phạt vi phạm hành chính trong lĩnh vực tiết kiệm, chống lãng phí\n264/2026/NĐ-CP\n01/07/2026\t\nVề bảo đảm chuyến bay chuyên cơ, chuyên khoang\n172/NQ-CP\n01/07/2026\t\nVề việc dự án Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng\n28/2026/TT-BYT\n01/07/2026\t\nBan hành Danh mục thuốc hóa dược, thuốc dược liệu, vắc xin, sinh phẩm, nguyên liệu làm thuốc, bán thành phẩm thuốc và bán thành phẩm dược liệu có mức độ rủi ro cao, mức độ rủi ro trung bình thuộc trách nhiệm quản lý của Bộ Y tế\n27/2026/TT-BYT\n01/07/2026\t\nBan hành Danh mục thực phẩm; dụng cụ chứa đựng thực phẩm, vật liệu bao gói tiếp xúc trực tiếp với thực phẩm có mức độ rủi ro trung bình thuộc trách nhiệm quản lý của Bộ Y tế\n26/2026/TT-BYT\n01/07/2026\t\nBan hành Danh mục dược liệu, thuốc cổ truyền có mức độ rủi ro trung bình thuộc trách nhiệm quản lý của Bộ Y tế\nXem thêm\n\t\t\nCỔNG\nDỊCH VỤ CÔNG\nQUỐC GIA\nDịch vụ công trực tuyến\nThủ tục hành chính\nPhản ánh kiến nghị"
+        },
+        {
+          "order": 39,
+          "type": "table",
+          "text": "Số ký hiệu\nNgày ban hành\tTrích yếu\n66/QĐ-BCĐ\n02/07/2026\t\nBan hành Quy chế tổ chức và hoạt động của Ban Chỉ đạo quốc gia chống buôn lậu, gian lận thương mại và hàng giả\n1183/QĐ-TTg\n01/07/2026\t\nVề giải thể Ban Chỉ đạo tái cơ cấu Tổng công ty Công nghiệp tàu thủy (SBIC)\n269/2026/NĐ-CP\n01/07/2026\t\nQuy định một số cơ chế, chính sách bảo tồn và phát huy văn hóa truyền thống các dân tộc thiểu số\n268/2026/NĐ-CP\n01/07/2026\t\nVề khuyến nông\n265/2026/NĐ-CP\n01/07/2026\t\nQuy định xử phạt vi phạm hành chính trong lĩnh vực tiết kiệm, chống lãng phí\n264/2026/NĐ-CP\n01/07/2026\t\nVề bảo đảm chuyến bay chuyên cơ, chuyên khoang\n172/NQ-CP\n01/07/2026\t\nVề việc dự án Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Ưu đãi người có công với cách mạng\n28/2026/TT-BYT\n01/07/2026\t\nBan hành Danh mục thuốc hóa dược, thuốc dược liệu, vắc xin, sinh phẩm, nguyên liệu làm thuốc, bán thành phẩm thuốc và bán thành phẩm dược liệu có mức độ rủi ro cao, mức độ rủi ro trung bình thuộc trách nhiệm quản lý của Bộ Y tế\n27/2026/TT-BYT\n01/07/2026\t\nBan hành Danh mục thực phẩm; dụng cụ chứa đựng thực phẩm, vật liệu bao gói tiếp xúc trực tiếp với thực phẩm có mức độ rủi ro trung bình thuộc trách nhiệm quản lý của Bộ Y tế\n26/2026/TT-BYT\n01/07/2026\t\nBan hành Danh mục dược liệu, thuốc cổ truyền có mức độ rủi ro trung bình thuộc trách nhiệm quản lý của Bộ Y tế"
+        },
+        {
+          "order": 40,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/tienich/bgdichvucong.jpg",
+          "alt": "Trang Cổng dịch vụ công quốc gia"
+        },
+        {
+          "order": 41,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/tienich/demo/hopbao.png",
+          "alt": "Họp báo Chính phủ"
+        },
+        {
+          "order": 42,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/banner/chidaodieuhanh.jpg",
+          "alt": "Thông tin chỉ đạo, điều hành"
+        },
+        {
+          "order": 43,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/tienich/demo/thongtin.png",
+          "alt": "Thông tin kinh tế  - xã hội"
+        },
+        {
+          "order": 44,
+          "type": "table",
+          "text": "XÂY DỰNG CHÍNH SÁCH"
+        },
+        {
+          "order": 45,
+          "type": "table",
+          "text": "CHÍNH SÁCH MỚI\nỨng dụng công nghệ phải lấy người học làm trung tâm\n\n(Chinhphu.vn) - Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Thông tư số 49/2026/TT-BGDĐT quy định ứng...\n\n15:40\nDanh mục sản phẩm, hàng hóa có mức độ rủi ro cao lĩnh vực khoa học và công nghệ\n17:32\nQuy định mức thu phí thi hành án dân sự\n\t\n \n\t\nTHAM VẤN CHÍNH SÁCH\nNhiều bộ ngành, địa phương giải ngân vốn đầu tư công đạt thấp\n\n(Chinhphu.vn) - Bộ Tài chính cho biết, số giải ngân vốn đầu tư công từ đầu năm đến hết ngày...\n\n16:55\nDự kiến học sinh, sinh viên khó khăn được vay đến 8 triệu đồng/tháng\n17:22\nĐề xuất quy định mới về thuế tài nguyên"
+        },
+        {
+          "order": 46,
+          "type": "li",
+          "text": "CHÍNH SÁCH MỚI"
+        },
+        {
+          "order": 47,
+          "type": "img",
+          "src": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/7/3/ungdungcn-1783056492529319420962-3-0-403-640-crop-17830565349661757678169.jpg",
+          "alt": "Ứng dụng công nghệ phải lấy người học làm trung tâm"
+        },
+        {
+          "order": 48,
+          "type": "p",
+          "text": "(Chinhphu.vn) - Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Thông tư số 49/2026/TT-BGDĐT quy định ứng..."
+        },
+        {
+          "order": 49,
+          "type": "li",
+          "text": "15:40\nDanh mục sản phẩm, hàng hóa có mức độ rủi ro cao lĩnh vực khoa học và công nghệ"
+        },
+        {
+          "order": 50,
+          "type": "li",
+          "text": "17:32\nQuy định mức thu phí thi hành án dân sự"
+        },
+        {
+          "order": 51,
+          "type": "li",
+          "text": "THAM VẤN CHÍNH SÁCH"
+        },
+        {
+          "order": 52,
+          "type": "img",
+          "src": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/7/1/dtc-17828990531521156862892-25-0-366-546-crop-1782899546807477624174.jpg",
+          "alt": "Nhiều bộ ngành, địa phương giải ngân vốn đầu tư công đạt thấp"
+        },
+        {
+          "order": 53,
+          "type": "p",
+          "text": "(Chinhphu.vn) - Bộ Tài chính cho biết, số giải ngân vốn đầu tư công từ đầu năm đến hết ngày..."
+        },
+        {
+          "order": 54,
+          "type": "li",
+          "text": "16:55\nDự kiến học sinh, sinh viên khó khăn được vay đến 8 triệu đồng/tháng"
+        },
+        {
+          "order": 55,
+          "type": "li",
+          "text": "17:22\nĐề xuất quy định mới về thuế tài nguyên"
+        },
+        {
+          "order": 56,
+          "type": "table",
+          "text": "GÓP Ý DỰ THẢO\nTải xuống\nDự thảo Thông tư hướng dẫn một số nội dung xác định và quản lý chi phí dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng\nXem toàn văn\nXem các góp ý\n Gửi góp ý\nTải xuống\nDự thảo Thông tư ban hành định mức xây dựng áp dụng cho Dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng\nXem toàn văn\nXem các góp ý\n Gửi góp ý\nTải xuống\nDự thảo Quyết định của Thủ tướng Chính phủ về tín dụng đối với học sinh, sinh viên\nXem toàn văn\nXem các góp ý\n Gửi góp ý\nTải xuống\nDự thảo Thông tư sửa đổi, bổ sung một số điều của Thông tư số 152/2015/TT-BTC ngày 02 tháng 10 năm 2015 của Bộ trưởng Bộ Tài chính hướng dẫn về thuế tài nguyên\nXem toàn văn\nXem các góp ý\n Gửi góp ý\nXem thêm"
+        },
+        {
+          "order": 57,
+          "type": "table",
+          "text": "BỘ, CƠ QUAN CHÍNH PHỦ\nChính sách về khuyến nông\n\n(Chinhphu.vn) - Nhiều chính sách về khuyến nông được quy định tại Nghị định số 268/2026/NĐ-CP của...\n\n14:41\nGiải thể Ban chỉ đạo tái cơ cấu Tổng công ty Công nghiệp tàu thủy\n14:31\nQuy định mới về phù hiệu, cấp hiệu, trang phục và biển hiệu của công chức thuế\n11:40\nKhẩn trương hoàn thiện, không để chậm tiến độ 23 dự án luật, nghị quyết\n\t\t\nTỈNH, THÀNH PHỐ\nPhê chuẩn miễn nhiệm chức vụ Phó Chủ tịch UBND Thành phố Hồ Chí Minh\n\n(Chinhphu.vn) - Thủ tướng Chính phủ Lê Minh Hưng vừa ký Quyết định số 1198/QĐ-TTg ngày 3/7/2026 phê...\n\n17:53\nCác biện pháp bảo đảm tái hòa nhập cộng đồng đối với người chấp hành xong hình phạt tù\n16:14\nChấm dứt hoạt động dự án Đầu tư Khai thác và tuyển quặng sắt mỏ Thạch Khê – Hà Tĩnh\n16:01\nQuy định về thi hành án đối với pháp nhân thương mại"
+        },
+        {
+          "order": 58,
+          "type": "li",
+          "text": "BỘ, CƠ QUAN CHÍNH PHỦ"
+        },
+        {
+          "order": 59,
+          "type": "img",
+          "src": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/7/2/8-1782983638547149726694-0-0-731-1169-crop-17829840021951857748549.jpg",
+          "alt": "Chính sách về khuyến nông"
+        },
+        {
+          "order": 60,
+          "type": "p",
+          "text": "(Chinhphu.vn) - Nhiều chính sách về khuyến nông được quy định tại Nghị định số 268/2026/NĐ-CP của..."
+        },
+        {
+          "order": 61,
+          "type": "li",
+          "text": "14:41\nGiải thể Ban chỉ đạo tái cơ cấu Tổng công ty Công nghiệp tàu thủy"
+        },
+        {
+          "order": 62,
+          "type": "li",
+          "text": "14:31\nQuy định mới về phù hiệu, cấp hiệu, trang phục và biển hiệu của công chức thuế"
+        },
+        {
+          "order": 63,
+          "type": "li",
+          "text": "11:40\nKhẩn trương hoàn thiện, không để chậm tiến độ 23 dự án luật, nghị quyết"
+        },
+        {
+          "order": 64,
+          "type": "li",
+          "text": "TỈNH, THÀNH PHỐ"
+        },
+        {
+          "order": 65,
+          "type": "img",
+          "src": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/7/3/ongcuong-17830707024681467593488-0-0-962-1539-crop-17830709237531898764038.jpg",
+          "alt": "Phê chuẩn miễn nhiệm chức vụ Phó Chủ tịch UBND Thành phố Hồ Chí Minh"
+        },
+        {
+          "order": 66,
+          "type": "p",
+          "text": "(Chinhphu.vn) - Thủ tướng Chính phủ Lê Minh Hưng vừa ký Quyết định số 1198/QĐ-TTg ngày 3/7/2026 phê..."
+        },
+        {
+          "order": 67,
+          "type": "li",
+          "text": "17:53\nCác biện pháp bảo đảm tái hòa nhập cộng đồng đối với người chấp hành xong hình phạt tù"
+        },
+        {
+          "order": 68,
+          "type": "li",
+          "text": "16:14\nChấm dứt hoạt động dự án Đầu tư Khai thác và tuyển quặng sắt mỏ Thạch Khê – Hà Tĩnh"
+        },
+        {
+          "order": 69,
+          "type": "li",
+          "text": "16:01\nQuy định về thi hành án đối với pháp nhân thương mại"
+        },
+        {
+          "order": 70,
+          "type": "table",
+          "text": "CÁC BỘ VÀ CƠ QUAN NGANG BỘ\nBộ Quốc phòng\nBộ Công an\nBộ Ngoại giao\nBộ Nội vụ\nBộ Tư pháp\nBộ Tài chính\nBộ Công Thương\nBộ Nông nghiệp và Môi trường\nBộ Xây dựng\nBộ Văn hóa, Thể thao và Du lịch\nBộ Khoa học và Công nghệ\nBộ Giáo dục và Đào tạo\nBộ Y tế\nBộ Dân tộc và Tôn giáo\nVăn phòng Chính phủ\nNgân hàng Nhà nước Việt Nam\nThanh tra Chính phủ\n\t\t\nTHÔNG TIN CÁC TỈNH, THÀNH PHỐ\nThành phố Hà Nội\nThành phố Hồ Chí Minh\nThành phố Hải Phòng\nThành phố Đà Nẵng\nThành phố Cần Thơ\nThành phố Huế\nThành phố Đồng Nai\nTỉnh An Giang\nTỉnh Bắc Ninh\nTỉnh Cao Bằng\nTỉnh Cà Mau\nTỉnh Điện Biên\nTỉnh Đắk Lắk\nTỉnh Đồng Tháp\nTỉnh Gia Lai\nTỉnh Hà Tĩnh\nTỉnh Hưng Yên\nTỉnh Khánh Hòa\nTỉnh Lai Châu\nTỉnh Lào Cai\nTỉnh Lâm Đồng\nTỉnh Lạng Sơn\nTỉnh Nghệ An\nTỉnh Ninh Bình\nTỉnh Phú Thọ\nTỉnh Quảng Ngãi\nTỉnh Quảng Ninh\nTỉnh Quảng Trị\nTỉnh Sơn La\nTỉnh Thanh Hóa\nTỉnh Thái Nguyên\nTỉnh Tuyên Quang\nTỉnh Tây Ninh\nTỉnh Vĩnh Long"
+        },
+        {
+          "order": 71,
+          "type": "h2",
+          "text": "CÁC BỘ VÀ CƠ QUAN NGANG BỘ"
+        },
+        {
+          "order": 72,
+          "type": "li",
+          "text": "Bộ Quốc phòng"
+        },
+        {
+          "order": 73,
+          "type": "h3",
+          "text": "Bộ Quốc phòng"
+        },
+        {
+          "order": 74,
+          "type": "li",
+          "text": "Bộ Công an"
+        },
+        {
+          "order": 75,
+          "type": "h3",
+          "text": "Bộ Công an"
+        },
+        {
+          "order": 76,
+          "type": "li",
+          "text": "Bộ Ngoại giao"
+        },
+        {
+          "order": 77,
+          "type": "h3",
+          "text": "Bộ Ngoại giao"
+        },
+        {
+          "order": 78,
+          "type": "li",
+          "text": "Bộ Nội vụ"
+        },
+        {
+          "order": 79,
+          "type": "h3",
+          "text": "Bộ Nội vụ"
+        },
+        {
+          "order": 80,
+          "type": "li",
+          "text": "Bộ Tư pháp"
+        },
+        {
+          "order": 81,
+          "type": "h3",
+          "text": "Bộ Tư pháp"
+        },
+        {
+          "order": 82,
+          "type": "li",
+          "text": "Bộ Tài chính"
+        },
+        {
+          "order": 83,
+          "type": "h3",
+          "text": "Bộ Tài chính"
+        },
+        {
+          "order": 84,
+          "type": "li",
+          "text": "Bộ Công Thương"
+        },
+        {
+          "order": 85,
+          "type": "h3",
+          "text": "Bộ Công Thương"
+        },
+        {
+          "order": 86,
+          "type": "li",
+          "text": "Bộ Nông nghiệp và Môi trường"
+        },
+        {
+          "order": 87,
+          "type": "h3",
+          "text": "Bộ Nông nghiệp và Môi trường"
+        },
+        {
+          "order": 88,
+          "type": "li",
+          "text": "Bộ Xây dựng"
+        },
+        {
+          "order": 89,
+          "type": "h3",
+          "text": "Bộ Xây dựng"
+        },
+        {
+          "order": 90,
+          "type": "li",
+          "text": "Bộ Văn hóa, Thể thao và Du lịch"
+        },
+        {
+          "order": 91,
+          "type": "h3",
+          "text": "Bộ Văn hóa, Thể thao và Du lịch"
+        },
+        {
+          "order": 92,
+          "type": "li",
+          "text": "Bộ Khoa học và Công nghệ"
+        },
+        {
+          "order": 93,
+          "type": "h3",
+          "text": "Bộ Khoa học và Công nghệ"
+        },
+        {
+          "order": 94,
+          "type": "li",
+          "text": "Bộ Giáo dục và Đào tạo"
+        },
+        {
+          "order": 95,
+          "type": "h3",
+          "text": "Bộ Giáo dục và Đào tạo"
+        },
+        {
+          "order": 96,
+          "type": "li",
+          "text": "Bộ Y tế"
+        },
+        {
+          "order": 97,
+          "type": "h3",
+          "text": "Bộ Y tế"
+        },
+        {
+          "order": 98,
+          "type": "li",
+          "text": "Bộ Dân tộc và Tôn giáo"
+        },
+        {
+          "order": 99,
+          "type": "h3",
+          "text": "Bộ Dân tộc và Tôn giáo"
+        },
+        {
+          "order": 100,
+          "type": "li",
+          "text": "Văn phòng Chính phủ"
+        },
+        {
+          "order": 101,
+          "type": "h3",
+          "text": "Văn phòng Chính phủ"
+        },
+        {
+          "order": 102,
+          "type": "li",
+          "text": "Ngân hàng Nhà nước Việt Nam"
+        },
+        {
+          "order": 103,
+          "type": "h3",
+          "text": "Ngân hàng Nhà nước Việt Nam"
+        },
+        {
+          "order": 104,
+          "type": "li",
+          "text": "Thanh tra Chính phủ"
+        },
+        {
+          "order": 105,
+          "type": "h3",
+          "text": "Thanh tra Chính phủ"
+        },
+        {
+          "order": 106,
+          "type": "h2",
+          "text": "THÔNG TIN CÁC TỈNH, THÀNH PHỐ"
+        },
+        {
+          "order": 107,
+          "type": "li",
+          "text": "Thành phố Hà Nội"
+        },
+        {
+          "order": 108,
+          "type": "li",
+          "text": "Thành phố Hồ Chí Minh"
+        },
+        {
+          "order": 109,
+          "type": "li",
+          "text": "Thành phố Hải Phòng"
+        },
+        {
+          "order": 110,
+          "type": "li",
+          "text": "Thành phố Đà Nẵng"
+        },
+        {
+          "order": 111,
+          "type": "li",
+          "text": "Thành phố Cần Thơ"
+        },
+        {
+          "order": 112,
+          "type": "li",
+          "text": "Thành phố Huế"
+        },
+        {
+          "order": 113,
+          "type": "li",
+          "text": "Thành phố Đồng Nai"
+        },
+        {
+          "order": 114,
+          "type": "li",
+          "text": "Tỉnh An Giang"
+        },
+        {
+          "order": 115,
+          "type": "li",
+          "text": "Tỉnh Bắc Ninh"
+        },
+        {
+          "order": 116,
+          "type": "li",
+          "text": "Tỉnh Cao Bằng"
+        },
+        {
+          "order": 117,
+          "type": "li",
+          "text": "Tỉnh Cà Mau"
+        },
+        {
+          "order": 118,
+          "type": "li",
+          "text": "Tỉnh Điện Biên"
+        },
+        {
+          "order": 119,
+          "type": "li",
+          "text": "Tỉnh Đắk Lắk"
+        },
+        {
+          "order": 120,
+          "type": "li",
+          "text": "Tỉnh Đồng Tháp"
+        },
+        {
+          "order": 121,
+          "type": "li",
+          "text": "Tỉnh Gia Lai"
+        },
+        {
+          "order": 122,
+          "type": "li",
+          "text": "Tỉnh Hà Tĩnh"
+        },
+        {
+          "order": 123,
+          "type": "li",
+          "text": "Tỉnh Hưng Yên"
+        },
+        {
+          "order": 124,
+          "type": "li",
+          "text": "Tỉnh Khánh Hòa"
+        },
+        {
+          "order": 125,
+          "type": "li",
+          "text": "Tỉnh Lai Châu"
+        },
+        {
+          "order": 126,
+          "type": "li",
+          "text": "Tỉnh Lào Cai"
+        },
+        {
+          "order": 127,
+          "type": "li",
+          "text": "Tỉnh Lâm Đồng"
+        },
+        {
+          "order": 128,
+          "type": "li",
+          "text": "Tỉnh Lạng Sơn"
+        },
+        {
+          "order": 129,
+          "type": "li",
+          "text": "Tỉnh Nghệ An"
+        },
+        {
+          "order": 130,
+          "type": "li",
+          "text": "Tỉnh Ninh Bình"
+        },
+        {
+          "order": 131,
+          "type": "li",
+          "text": "Tỉnh Phú Thọ"
+        },
+        {
+          "order": 132,
+          "type": "li",
+          "text": "Tỉnh Quảng Ngãi"
+        },
+        {
+          "order": 133,
+          "type": "li",
+          "text": "Tỉnh Quảng Ninh"
+        },
+        {
+          "order": 134,
+          "type": "li",
+          "text": "Tỉnh Quảng Trị"
+        },
+        {
+          "order": 135,
+          "type": "li",
+          "text": "Tỉnh Sơn La"
+        },
+        {
+          "order": 136,
+          "type": "li",
+          "text": "Tỉnh Thanh Hóa"
+        },
+        {
+          "order": 137,
+          "type": "li",
+          "text": "Tỉnh Thái Nguyên"
+        },
+        {
+          "order": 138,
+          "type": "li",
+          "text": "Tỉnh Tuyên Quang"
+        },
+        {
+          "order": 139,
+          "type": "li",
+          "text": "Tỉnh Tây Ninh"
+        },
+        {
+          "order": 140,
+          "type": "li",
+          "text": "Tỉnh Vĩnh Long"
+        },
+        {
+          "order": 141,
+          "type": "table",
+          "text": "CHÍNH PHỦ VỚI CÔNG DÂN\nĐang xây nhà, có được xác nhận ‘chưa có nhà ở’ để vay ưu đãi?\n\n(Chinhphu.vn) - Ông Hoàng Kim Chung (Hà Nội) là viên chức, có nhu cầu vay vốn ưu đãi qua Ngân hàng...\n\n11:05\nChuyển xếp ngạch chuyên viên chính các chức danh thuộc HĐND xã\n10:04\nKhai thuế đất theo quyết định chuyển mục đích hay ngày cấp Giấy chứng nhận?\n09:03\nXác định thời điểm sử dụng đất khi cấp Giấy chứng nhận\nGửi phản ánh, kiến nghị \n\t\t\nCHÍNH PHỦ VỚI DOANH NGHIỆP\nKhung chuẩn mực đạo đức, văn hóa kinh doanh gắn với bản sắc dân tộc và tiếp cận được tinh hoa văn...\n\n(Chinhphu.vn) - Phó Thủ tướng Phạm Thị Thanh Trà vừa ký Quyết định số 1157/QĐ-TTg ngày 26/6/2026...\n\n17:13\nHình thành các doanh nghiệp công nghệ chiến lược quy mô lớn giai đoạn 2026-2030\n17:56\nXây dựng nền kinh tế số năng động dựa trên nền tảng số, dữ liệu và AI\n16:49\nChủ trương quyết toán chi phí tiền lương của 3 Ngân hàng: CB, GPBank và OceanBank\nGửi phản ánh, kiến nghị"
+        },
+        {
+          "order": 142,
+          "type": "li",
+          "text": "CHÍNH PHỦ VỚI CÔNG DÂN"
+        },
+        {
+          "order": 143,
+          "type": "img",
+          "src": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/7/3/hoangkimchung-17830541465681059402575-0-0-562-900-crop-1783054148972250280824.jpg",
+          "alt": "Đang xây nhà, có được xác nhận ‘chưa có nhà ở’ để vay ưu đãi?"
+        },
+        {
+          "order": 144,
+          "type": "p",
+          "text": "(Chinhphu.vn) - Ông Hoàng Kim Chung (Hà Nội) là viên chức, có nhu cầu vay vốn ưu đãi qua Ngân hàng..."
+        },
+        {
+          "order": 145,
+          "type": "li",
+          "text": "11:05\nChuyển xếp ngạch chuyên viên chính các chức danh thuộc HĐND xã"
+        },
+        {
+          "order": 146,
+          "type": "li",
+          "text": "10:04\nKhai thuế đất theo quyết định chuyển mục đích hay ngày cấp Giấy chứng nhận?"
+        },
+        {
+          "order": 147,
+          "type": "li",
+          "text": "09:03\nXác định thời điểm sử dụng đất khi cấp Giấy chứng nhận"
+        },
+        {
+          "order": 148,
+          "type": "li",
+          "text": "CHÍNH PHỦ VỚI DOANH NGHIỆP"
+        },
+        {
+          "order": 149,
+          "type": "img",
+          "src": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/6/27/dnvn-1782537587242943793453-0-0-500-800-crop-17825379249541934908330.jpg",
+          "alt": "Khung chuẩn mực đạo đức, văn hóa kinh doanh gắn với bản sắc dân tộc và tiếp cận được tinh hoa văn hóa kinh doanh thế giới"
+        },
+        {
+          "order": 150,
+          "type": "p",
+          "text": "(Chinhphu.vn) - Phó Thủ tướng Phạm Thị Thanh Trà vừa ký Quyết định số 1157/QĐ-TTg ngày 26/6/2026..."
+        },
+        {
+          "order": 151,
+          "type": "li",
+          "text": "17:13\nHình thành các doanh nghiệp công nghệ chiến lược quy mô lớn giai đoạn 2026-2030"
+        },
+        {
+          "order": 152,
+          "type": "li",
+          "text": "17:56\nXây dựng nền kinh tế số năng động dựa trên nền tảng số, dữ liệu và AI"
+        },
+        {
+          "order": 153,
+          "type": "li",
+          "text": "16:49\nChủ trương quyết toán chi phí tiền lương của 3 Ngân hàng: CB, GPBank và OceanBank"
+        },
+        {
+          "order": 154,
+          "type": "table",
+          "text": "CÁC TRANG THÀNH PHẦN\nTrang thông tin doanh nghiệp\nGiải đáp chính sách Online\nChuyên trang Thủ đô Hà Nội\nChuyên trang Thành phố Hồ Chí Minh\nDiễn đàn Cạnh tranh quốc gia\nTiếng chuông"
+        },
+        {
+          "order": 155,
+          "type": "li",
+          "text": "Trang thông tin doanh nghiệp"
+        },
+        {
+          "order": 156,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/tienich/demo/image_2021-06-17_14-08-21.png",
+          "alt": "Trang thông tin doanh nghiệp"
+        },
+        {
+          "order": 157,
+          "type": "li",
+          "text": "Giải đáp chính sách Online"
+        },
+        {
+          "order": 158,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/tienich/demo/image_2021-06-17_14-08-44.png",
+          "alt": "Giải đáp chính sách Online"
+        },
+        {
+          "order": 159,
+          "type": "li",
+          "text": "Chuyên trang Thủ đô Hà Nội"
+        },
+        {
+          "order": 160,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/tienich/demo/image_2021-06-17_14-09-03.png",
+          "alt": "Chuyên trang Thủ đô Hà Nội"
+        },
+        {
+          "order": 161,
+          "type": "li",
+          "text": "Chuyên trang Thành phố Hồ Chí Minh"
+        },
+        {
+          "order": 162,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/tienich/demo/image_2021-06-17_14-08-32.png",
+          "alt": "Chuyên trang Thành phố Hồ Chí Minh"
+        },
+        {
+          "order": 163,
+          "type": "li",
+          "text": "Diễn đàn Cạnh tranh quốc gia"
+        },
+        {
+          "order": 164,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/tienich/demo/image_2021-06-17_14-08-52.png",
+          "alt": "Diễn đàn Cạnh tranh quốc gia"
+        },
+        {
+          "order": 165,
+          "type": "li",
+          "text": "Tiếng chuông"
+        },
+        {
+          "order": 166,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/tienich/demo/image_2021-06-17_14-09-12.png",
+          "alt": "Tiếng chuông"
+        }
+      ]
+    },
+    {
+      "block_id": "block_003",
+      "dom_tag": "div",
+      "dom_class": "FooterBar",
+      "dom_id": "FooterBar",
+      "bbox": {
+        "height": 270,
+        "width": 1200,
+        "x": 0,
+        "y": 6885
+      },
+      "elements": [
+        {
+          "order": 1,
+          "type": "table",
+          "text": "© CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ\n\nCục trưởng: Nguyễn Hồng Sâm\n\nTrụ sở: 16 Lê Hồng Phong - Ba Đình - Hà Nội.\n\nĐiện thoại: Văn phòng: 080 43162; Fax: 080.48924\n\nEmail: thongtinchinhphu@chinhphu.vn\n\nGiới thiệu\nCổng TTĐT\nChính phủ\n\nThư điện tử công vụ Chính phủ\n\nLiên hệ\n\nSơ đồ\nCổng TTĐT\nChính phủ\n\nGhi rõ nguồn 'Cổng Thông tin điện tử Chính phủ' hoặc 'www.chinhphu.vn' khi phát hành lại thông tin từ các nguồn này."
+        },
+        {
+          "order": 2,
+          "type": "h2",
+          "text": "© CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ"
+        },
+        {
+          "order": 3,
+          "type": "p",
+          "text": "Cục trưởng: Nguyễn Hồng Sâm"
+        },
+        {
+          "order": 4,
+          "type": "p",
+          "text": "Trụ sở: 16 Lê Hồng Phong - Ba Đình - Hà Nội."
+        },
+        {
+          "order": 5,
+          "type": "p",
+          "text": "Điện thoại: Văn phòng: 080 43162; Fax: 080.48924"
+        },
+        {
+          "order": 6,
+          "type": "p",
+          "text": "Email: thongtinchinhphu@chinhphu.vn"
+        },
+        {
+          "order": 7,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/Icon/icon-link-1.png",
+          "alt": "Giới thiệu Cổng Thông tin điện tử Chính phủ"
+        },
+        {
+          "order": 8,
+          "type": "p",
+          "text": "Giới thiệu\nCổng TTĐT\nChính phủ"
+        },
+        {
+          "order": 9,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/Icon/icon-link-2.png",
+          "alt": "Thư điện tử công vụ Chính phủ"
+        },
+        {
+          "order": 10,
+          "type": "p",
+          "text": "Thư điện tử công vụ Chính phủ"
+        },
+        {
+          "order": 11,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/Icon/icon-link-3.png",
+          "alt": "Liên hệ"
+        },
+        {
+          "order": 12,
+          "type": "p",
+          "text": "Liên hệ"
+        },
+        {
+          "order": 13,
+          "type": "img",
+          "src": "https://datafiles.chinhphu.vn/cpp/1/Icon/icon-link-4.png",
+          "alt": "Sơ đồ cổng TTĐT Chính phủ"
+        },
+        {
+          "order": 14,
+          "type": "p",
+          "text": "Sơ đồ\nCổng TTĐT\nChính phủ"
+        },
+        {
+          "order": 15,
+          "type": "p",
+          "text": "Ghi rõ nguồn 'Cổng Thông tin điện tử Chính phủ' hoặc 'www.chinhphu.vn' khi phát hành lại thông tin từ các nguồn này."
+        }
+      ]
+    }
+  ]
+}

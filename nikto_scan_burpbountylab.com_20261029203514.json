@@ -1,0 +1,145 @@
+[
+   {
+      "end_time" : "2026-10-29 20:36:16 +0700",
+      "host" : "burpbountylab.com",
+      "ip" : "5.189.168.252",
+      "port" : "80",
+      "server_banner" : null,
+      "start_time" : "2026-10-29 20:35:15 +0700",
+      "vulnerabilities" : [
+         {
+            "id" : 750001,
+            "method" : "GET",
+            "msg" : "http://localhost:8080/actuator/heapdump: Spring Boot Actuator endpoint discovered via /actuator _links.",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750001,
+            "method" : "GET",
+            "msg" : "http://localhost:8080/actuator/metrics: Spring Boot Actuator endpoint discovered via /actuator _links.",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750001,
+            "method" : "GET",
+            "msg" : "http://localhost:8080/actuator: Spring Boot Actuator endpoint discovered via /actuator _links.",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750001,
+            "method" : "GET",
+            "msg" : "http://localhost:8080/actuator/mappings: Spring Boot Actuator endpoint discovered via /actuator _links.",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750001,
+            "method" : "GET",
+            "msg" : "http://localhost:8080/actuator/loggers: Spring Boot Actuator endpoint discovered via /actuator _links.",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750001,
+            "method" : "GET",
+            "msg" : "http://localhost:8080/actuator/health: Spring Boot Actuator endpoint discovered via /actuator _links.",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750001,
+            "method" : "GET",
+            "msg" : "http://localhost:8080/actuator/env: Spring Boot Actuator endpoint discovered via /actuator _links.",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750001,
+            "method" : "GET",
+            "msg" : "http://localhost:8080/actuator/beans: Spring Boot Actuator endpoint discovered via /actuator _links.",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750002,
+            "method" : "GET",
+            "msg" : "/actuator/health: Spring Boot Actuator health endpoint exposed.",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/#health",
+            "url" : "/"
+         },
+         {
+            "id" : 750004,
+            "method" : "GET",
+            "msg" : "/actuator/env: Spring Boot Actuator endpoint exposed (valid JSON response).",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750004,
+            "method" : "GET",
+            "msg" : "/actuator/mappings: Spring Boot Actuator endpoint exposed (valid JSON response).",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750004,
+            "method" : "GET",
+            "msg" : "/actuator/metrics: Spring Boot Actuator endpoint exposed (valid JSON response).",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750004,
+            "method" : "GET",
+            "msg" : "/actuator/beans: Spring Boot Actuator endpoint exposed (valid JSON response).",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : 750004,
+            "method" : "GET",
+            "msg" : "/actuator/loggers: Spring Boot Actuator endpoint exposed (valid JSON response).",
+            "references" : "https://docs.spring.io/spring-boot/docs/current/actuator-api/html/",
+            "url" : "/"
+         },
+         {
+            "id" : "013587",
+            "method" : "GET",
+            "msg" : "Suggested security header missing: content-security-policy.",
+            "references" : "https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP",
+            "url" : "/"
+         },
+         {
+            "id" : "013587",
+            "method" : "GET",
+            "msg" : "Suggested security header missing: permissions-policy.",
+            "references" : "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy",
+            "url" : "/"
+         },
+         {
+            "id" : "013587",
+            "method" : "GET",
+            "msg" : "Suggested security header missing: strict-transport-security.",
+            "references" : "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security",
+            "url" : "/"
+         },
+         {
+            "id" : "013587",
+            "method" : "GET",
+            "msg" : "Suggested security header missing: referrer-policy.",
+            "references" : "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy",
+            "url" : "/"
+         },
+         {
+            "id" : "013587",
+            "method" : "GET",
+            "msg" : "Suggested security header missing: x-content-type-options.",
+            "references" : "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options",
+            "url" : "/"
+         }
+      ]
+   }
+]
