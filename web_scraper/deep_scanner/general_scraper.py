@@ -195,7 +195,7 @@ class ToolScraper:
         finally:
             if os.path.exists(saved_file):
                 os.unlink(saved_file)
-            return findings
+        return findings
     def classify_nikto(self,msg: str) -> str:
         msg_lower = msg.lower()
         if 'header' in msg_lower and ('missing' in msg_lower or 'suggested' in msg_lower):
@@ -260,7 +260,7 @@ class ToolScraper:
             print(f'Lỗi khi đọc file Wapiti: {e}')
         finally:
             os.unlink(tmp_path)
-            return findings
+        return findings
     def severity_from_wapiti_level(self,level: int) -> str:
         mapping = {1: 'low', 2: 'medium', 3: 'high'}
         return mapping.get(level, 'low')
@@ -277,8 +277,11 @@ class ToolScraper:
         all_findings.sort(key=lambda x: severity_order.get(x.severity, 99))
 
         return [asdict(f) for f in all_findings]
-    def endpoint_scan(self,wordlist: str = "/usr/share/wordlists/dirb/common.txt")-> list[dict]:
+    def endpoint_scan(self, wordlist: str = "/usr/share/wordlists/dirb/common.txt") -> list[dict]:
         target = f"{self.url.rstrip('/')}/FUZZ"
+
+        with tempfile.NamedTemporaryFile(suffix=".json", delete=False) as tmp:
+            out_path = tmp.name
         command = [
             'ffuf',
             '-u', target,
@@ -286,31 +289,37 @@ class ToolScraper:
             '-mc', '200,301,302,403',
             '-t', '50',
             '-timeout', '5',
-            '-of', 'json',
-            '-o', '-',          
-            '-s',                
-        ] 
-        result = subprocess.run(command, capture_output=True, text=True, timeout=120)
-        if not result.stdout:
-            return []
+            '-o', out_path,     
+            '-of', 'json',      
+            '-s',             
+        ]
+
         try:
-            data = json.loads(result.stdout)
-            results = data.get('results', [])
+            subprocess.run(command, capture_output=True, text=True, timeout=120)
+
+            if not os.path.exists(out_path) or os.path.getsize(out_path) == 0:
+                return []
+
+            with open(out_path, 'r', encoding='utf-8') as f:
+                data = json.load(f)
 
             return [{
                 'url': r.get('url'),
                 'status': r.get('status'),
                 'length': r.get('length'),
                 'words': r.get('words'),
-            } for r in results]
+            } for r in data.get('results', [])]
 
-        except json.JSONDecodeError:
+        except (subprocess.TimeoutExpired, json.JSONDecodeError):
             return []
+        finally:
+            if os.path.exists(out_path):
+                os.remove(out_path)
 if __name__ == "__main__":
     scraper=ToolScraper('http://burpbountylab.com')
     report={}
     start=time.perf_counter()
-    report=scraper.general_vuln_scan()
+    report=scraper.endpoint_scan()
     execute_time=time.perf_counter()-start
     print(f'Thời gian quét: {execute_time:.6f} giây')
     print(json.dumps(report,indent=4,ensure_ascii=False))

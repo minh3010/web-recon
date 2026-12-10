@@ -2,8 +2,23 @@ import subprocess
 import json
 import time
 import re
+import urllib.request
 from dataclasses import dataclass, asdict
 import xmltodict
+from web_scraper.deep_scanner.risk_eval import PLINH_Model
+def get_real_epss(cve_id):
+    """Truy vấn API FIRST EPSS thực tế."""
+    if not cve_id or not cve_id.startswith("CVE-"):
+        return 0.01
+    try:
+        url = f"https://api.first.org/data/v1/epss?cve={cve_id}"
+        req = urllib.request.urlopen(url, timeout=4)
+        data = json.loads(req.read().decode())
+        if data.get("data"):
+            return float(data["data"][0]["epss"])
+    except Exception:
+        pass
+    return 0.05
 @dataclass
 class CVEInfo:
     cve_id: str | None
@@ -11,8 +26,10 @@ class CVEInfo:
     port: str | None
     service: str | None
     version: str | None
+    exposure_level: float | None
     severity: str | None
     cvss_score: float | None
+    epss_score: float | None 
     description: str | None
     source_script: str | None
     reference: str | None
@@ -58,6 +75,7 @@ class CVEScanner:
                 version=None,
                 severity=info.get('severity'),
                 cvss_score=classification.get('cvss-score'),
+                epss_score=get_real_epss(cve_ids[0]) if cve_ids else 0.01,
                 description=info.get('description'),
                 source_script=data.get('template-id'),
                 reference=refs[0] if refs else None,
@@ -106,6 +124,10 @@ class CVEScanner:
         ports_data = host.get('ports', {}).get('port', [])
         if isinstance(ports_data, dict):
             ports_data = [ports_data]
+            if len(ports_data)>5:
+                exposure_level=1
+            else:
+                exposure_level=0.8
 
         for port in ports_data:
             port_id = port.get('@portid', '')
@@ -154,8 +176,10 @@ class CVEScanner:
                                     port=port_id,
                                     service=service_name,
                                     version=service_version,
+                                    exposure_level=exposure_level,
                                     severity=self.severity_from_score(score),
                                     cvss_score=score,
+                                    epss_score=get_real_epss(cve_id) if cve_id else 0.01,
                                     description=f"Version match: {service_version}",
                                     source_script='vulners',
                                     reference=f"https://vulners.com/cve/{cve_id}",
@@ -174,8 +198,10 @@ class CVEScanner:
                                 port=port_id,
                                 service=service_name,
                                 version=service_version,
+                                exposure_level=exposure_level,
                                 severity='confirmed' if is_vulnerable else 'checked',
                                 cvss_score=None,
+                                epss_score=get_real_epss(cve_id) if cve_id else 0.01,
                                 description=output[:300].strip(),
                                 source_script=script_id,
                                 reference=self.extract_reference(output),
@@ -190,6 +216,7 @@ class CVEScanner:
                             version=service_version,
                             severity='confirmed',
                             cvss_score=None,
+                            epss_score=get_real_epss(None),
                             description=output[:300].strip(),
                             source_script=script_id,
                             reference=self.extract_reference(output),
@@ -244,6 +271,9 @@ class CVEScanner:
 
         return [asdict(c) for c in merged]
 if __name__ == "__main__":
-    scanner = CVEScanner("php.testsparker.com")
+    asset="vulnweb.com"
+    scanner = CVEScanner(asset)
     results = scanner.summarize_cve_results()
-    print(json.dumps(results,indent=2,ensure_ascii=False))
+    eval_model = PLINH_Model(actor_capability=3.5, asset_criticality=3.0)
+    eval_results = eval_model.risk_assessment(results, eval_model.threat_intel_osint(asset))
+    print(json.dumps(eval_results, indent=2, ensure_ascii=False))

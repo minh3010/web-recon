@@ -1,14 +1,15 @@
 import json
 import os
 from datetime import datetime
-from web_scraper.text_scraper import TextScraper
-from web_scraper.img_scraper import ImageScraper
+#from web_scraper.text_scraper import TextScraper
+#from web_scraper.img_scraper import ImageScraper
 from web_scraper.deep_scanner.general_scraper import ToolScraper
 from web_scraper.feature_scraper import FeatureScraper
 from web_scraper.ssl_scraper import SslScraper
 from web_scraper.hidden_endpoints_zap import ZapScan
 from web_scraper.deep_scanner.tech_scanner import TechScanner
 from web_scraper.deep_scanner.cve_scanner import CVEScanner
+from web_scraper.deep_scanner.risk_eval import PLINH_Model
 class Export:
     def __init__(self,url):
         self.report = {}
@@ -27,15 +28,18 @@ class Export:
         tool_scraper = ToolScraper(self.url)
         tech_scanner = TechScanner(self.domain)
         cve_scanner = CVEScanner(self.domain)
-        zap_scanner = ZapScan(api_key='6n0416d5530furf9hee2c6ve5s', port='8080')
+        #zap_scanner = ZapScan(api_key='6n0416d5530furf9hee2c6ve5s', port='8080')
 
         self.report['technologies']=tech_scanner.whatweb_scan()
         self.report['waf']=tool_scraper.waf_scan()
-        self.report['hidden_endpoints']=zap_scanner.crawling_proc(self.url)
+        #self.report['hidden_endpoints']=zap_scanner.crawling_proc(self.url)
+        self.report['hidden_endpoints']=tool_scraper.endpoint_scan()
         if self.ssl_status==True:
             ssl_scanner = SslScraper()
             self.report['ssl_vulnerabilities']=ssl_scanner.scan_tls_vulnerabilities(self.domain)
-        self.report['cves']=cve_scanner.summarize_cve_results()
+        cve_results=cve_scanner.summarize_cve_results()
+        eval_model = PLINH_Model()
+        self.report['PLINH assessment'] = eval_model.risk_assessment(cve_results, eval_model.threat_intel_osint(self.domain))
         self.report['general_vulnerabilities']=tool_scraper.general_vuln_scan()
 
     def get_feature_info(self,domain=True,ssl=True,port=True,dns=True):
